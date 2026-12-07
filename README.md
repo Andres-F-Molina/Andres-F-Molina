@@ -1,6 +1,6 @@
 # Hi, I'm Andres
 
-PhD electrochemist (University of Limerick) working on lithium-ion and next-generation battery cells: test design, data analysis, failure analysis, and explaining cell behaviour with dQ/dV and EIS.
+PhD electrochemist working on lithium-ion and next-generation battery cells: test design, data analysis, failure analysis, and explaining cell behaviour with dQ/dV and EIS.
 
 On the side I build small, open electrochemistry hardware.
 
