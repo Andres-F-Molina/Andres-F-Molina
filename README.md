@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Andres
 
-<!--
-**Andres-F-Molina/Andres-F-Molina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD electrochemist (University of Limerick) working on lithium-ion and next-generation battery cells: test design, data analysis, failure analysis, and explaining cell behaviour with dQ/dV and EIS.
 
-Here are some ideas to get you started:
+On the side I build small, open electrochemistry hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured
+
+- [LMP91000_SAMD21g_breakout](https://github.com/Andres-F-Molina/LMP91000_SAMD21g_breakout): a compact potentiostat built on the TI LMP91000 analog front end and a SAMD21 microcontroller. It runs chronoamperometry and impedance (EIS) sweeps, compiles in CI, and ships with a Python plotting tool.
+
+## Toolbox
+
+Python (PyBaMM, pandas, matplotlib), Arduino / C++, electrochemical impedance spectroscopy, differential capacity analysis, SEM and cross-section analysis.
+
+
+
+
+
+
+
